@@ -42,7 +42,7 @@ scatter(it, radius=1.dp, color=Color.Black)
 
 ![scatter](https://github.com/sanbeg/Composable-Charts/blob/main/composable-chart/src/debug/screenshotTest/reference/com/sanbeg/composable_chart/PreviewPlotTypes/PlotPreview_748aa731_4f59fc0b_5.png)
 
-# Plotting discrete functions
+# Discrete functions
 
 To plot a mathematical function, you can use `Function` composable.  This supports similar plot types to the `Plot` composable, but rather than take a `DataSet` as it's first argument, it takes a lambda as it's last argument.  i.e.
 
