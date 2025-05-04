@@ -6,7 +6,7 @@ The scale is set with the `xRange` and `yRange` modifiers, which can be applied 
 
 To manually scale your chart, you can specify two floats, for example `Modifier.xRange(0f, 10f)`.  This is equivalent to `Modifier.xRange(chartRangeOf(0f, 10f)`.
 
-## scaling to fit a data set
+## Scaling to fit a data set
 
 To fit a charge range exactly to your data, you can get the X & Y range of the data set, and bind that to the chart, i.e.
 ```kotlin
@@ -20,3 +20,6 @@ val yRange = myData.yRange().includeZero()
 Chart(Modifier.xRange(xRange).yRange(yRange)
 ```
 
+## Inverted scale
+
+Note that unlike a Kotlin range, a `ChartRange` doesn't enforce ordering of its start and end; inverting the range will simply cause the data to be inverted; i.e. specifying `Modifier.yRange(10f, 0f)` would give you a scale with 10 at the bottom and 0 on the top.
