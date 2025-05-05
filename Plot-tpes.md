@@ -61,3 +61,7 @@ Chart(
 
 ![function](https://github.com/sanbeg/Composable-Charts/blob/main/composable-chart/src/debug/screenshotTest/reference/com/sanbeg/composable_chart/PreviewFunctions/PreviewSinFunction_748aa731_0.png)
 
+## Reference
+
+See the [KDocs](https://sanbeg.github.io/Composable-Charts/composable-chart/com.sanbeg.composable_chart.plots/index.html) for more info.
+
