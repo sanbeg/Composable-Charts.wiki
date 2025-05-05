@@ -13,7 +13,7 @@ To fit a charge range exactly to your data, you can get the X & Y range of the d
 Chart(Modifier.xRange(myData.xRange()).yRange(myData.yRange()) { }
 ```
 
-Often, you'd want to fit the data, but also include the origin; for this we can use the `includeZero` extension.
+Often, you'd want to fit the data, but also include the origin; for this we can use the [includeZero](https://sanbeg.github.io/Composable-Charts/composable-chart-data/com.sanbeg.composable_chart_data.geometry/include-zero.html) extension.
 ```kotlin
 val xRange = myData.xRange().includeZero()
 val yRange = myData.yRange().includeZero()
