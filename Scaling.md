@@ -1,6 +1,6 @@
 This library has a built in scaling functionality.  This allows you specify the range of data to be shown by your chart and pass in the data in whatever logical units make sense for your use case, and allow the chart to scale it automatically.
 
-The scale is set with the [xRAnge](https://sanbeg.github.io/Composable-Charts/composable-chart/com.sanbeg.composable_chart.core/x-range.html)  and [yRange](https://sanbeg.github.io/Composable-Charts/composable-chart/com.sanbeg.composable_chart.core/y-range.html) modifiers, which can be applied to a `Chart`, to ensure consistent scaling, or to a `Plot` or axis to allow plots with different scales to coexist within the same chart.
+The scale is set with the [xRange](https://sanbeg.github.io/Composable-Charts/composable-chart/com.sanbeg.composable_chart.core/x-range.html)  and [yRange](https://sanbeg.github.io/Composable-Charts/composable-chart/com.sanbeg.composable_chart.core/y-range.html) modifiers, which can be applied to a `Chart`, to ensure consistent scaling, or to a `Plot` or axis to allow plots with different scales to coexist within the same chart.
 
 ## Manual scaling
 
